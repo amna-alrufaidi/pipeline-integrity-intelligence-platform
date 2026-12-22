@@ -1,0 +1,5 @@
+"ASSESSMENT_ID","PIPELINE_ID","ASSESSMENT_DATE","CORROSION_RISK_SCORE","FAILURE_PROBABILITY","RISK_LEVEL","RECOMMENDED_ACTION","REVIEWED_BY"
+1,1,"2026-12-19T00:00:00Z",25,8,"LOW","Continue routine corrosion monitoring and scheduled inspections.","Risk Analyst A"
+2,2,"2026-12-19T00:00:00Z",48,22,"MEDIUM","Investigate pressure variations and increase corrosion monitoring frequency.","Risk Analyst B"
+3,3,"2026-12-19T00:00:00Z",76,55,"HIGH","Perform detailed wall thickness assessment and prioritize corrective maintenance.","Risk Analyst C"
+4,5,"2026-12-19T00:00:00Z",94,82,"CRITICAL","Prioritize immediate engineering review and evaluate the need for operational intervention.","Risk Analyst A"

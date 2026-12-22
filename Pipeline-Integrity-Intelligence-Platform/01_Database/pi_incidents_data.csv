@@ -1,0 +1,5 @@
+"INCIDENT_ID","PIPELINE_ID","INCIDENT_DATE","INCIDENT_TYPE","SEVERITY","DESCRIPTION","ROOT_CAUSE","RESOLUTION_STATUS","RESOLVED_DATE"
+1,1,"2026-02-18T09:30:00Z","CORROSION","LOW","Minor corrosion detected during routine monitoring.","Protective coating degradation","RESOLVED","2026-02-20T00:00:00Z"
+2,2,"2026-07-12T14:00:00Z","PRESSURE_VARIATION","MEDIUM","Pressure fluctuation detected during pipeline operation.","Operating condition variation","INVESTIGATING",
+3,3,"2026-09-22T08:15:00Z","WALL_THICKNESS_REDUCTION","HIGH","Wall thickness reduction requires engineering assessment.","Long-term internal corrosion","OPEN",
+4,5,"2026-11-08T11:45:00Z","CORROSION","CRITICAL","Significant corrosion indication requires immediate technical review.","Protective system deterioration","INVESTIGATING",
